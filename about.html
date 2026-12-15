@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>आमच्या विषयी - माळेगाव</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+    /* Header */
+    .header {
+      background: #1e4f8a;
+      color: white;
+      padding: 15px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    /* Banner */
+    .banner {
+      position: relative;
+    }
+
+    .banner img {
+      width: 100%;
+      height:800px;
+      object-fit: cover;
+    }
+
+    .banner-text {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      color: white;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    /* Breadcrumb */
+    .breadcrumb {
+      padding: 10px 15px;
+      font-size: 14px;
+      color: #555;
+      background: #fff;
+    }
+
+    /* Content */
+    .container {
+      padding: 15px;
+      background: #fff;
+    }
+
+    h2 {
+      color: #1e4f8a;
+    }
+
+    p {
+      line-height: 1.7;
+      color: #333;
+    }
+
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    th {
+      background: #1e4f8a;
+      color: white;
+      padding: 10px;
+    }
+
+    td {
+      padding: 10px;
+      text-align: center;
+      background: #f9f9f9;
+    }
+
+    tr:nth-child(even) td {
+      background: #eeeeee;
+    }
+
+    footer {
+            background: #0f66c4;
+            color: rgb(9, 15, 178);
+            padding: 15px;
+            text-align: center; 
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    ग्रामपंचायत माळेगाव
+  </div>
+
+  <!-- Banner -->
+  <div class="banner">
+    <img src="grampanchayat img.jpeg" alt="Malegaon">
+    <div class="banner-text">ग्रामपंचायत माळेगाव</div>
+  </div>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    मुख्यपृष्ठ / आमच्या विषयी
+  </div>
+
+  <!-- About Content -->
+  <div class="container">
+
+    <h2>माळेगाव गावाचा इतिहास</h2>
+
+    <p>
+      माळेगाव हे गाव महाराष्ट्रातील एक महत्त्वाचे गाव आहे. हे गाव नैसर्गिक सौंदर्याने नटलेले असून
+      शेती हा येथील मुख्य व्यवसाय आहे. गावात विविध सामाजिक व सांस्कृतिक उपक्रम राबवले जातात.
+    </p>
+
+    <p>
+      माळेगाव गावाचा इतिहास प्राचीन काळापासून समृद्ध आहे. गावातील लोक एकत्रितपणे विकासासाठी
+      कार्यरत असून शिक्षण, स्वच्छता व आरोग्य यावर विशेष भर दिला जातो.
+    </p>
+
+    <h2>लोकसंख्या सांख्यिकी माहिती</h2>
+
+    <p>
+      खालील तक्त्यामध्ये माळेगाव गावातील लोकसंख्या व इतर माहिती दिलेली आहे.
+    </p>
+
+    <!-- Table -->
+    <table>
+      <tr>
+        <th>घटक</th>
+        <th>एकूण</th>
+        <th>पुरुष</th>
+        <th>स्त्रिया</th>
+      </tr>
+
+      <tr>
+        <td>एकूण लोकसंख्या</td>
+        <td>850</td>
+        <td>430</td>
+        <td>420</td>
+      </tr>
+
+      <tr>
+        <td>बालक संख्या (0-6)</td>
+        <td>120</td>
+        <td>65</td>
+        <td>55</td>
+      </tr>
+
+      <tr>
+        <td>अनुसूचित जाती (SC)</td>
+        <td>50</td>
+        <td>25</td>
+        <td>25</td>
+      </tr>
+
+      <tr>
+        <td>अनुसूचित जमाती (ST)</td>
+        <td>20</td>
+        <td>10</td>
+        <td>10</td>
+      </tr>
+
+      <tr>
+        <td>साक्षर व्यक्ती</td>
+        <td>600</td>
+        <td>320</td>
+        <td>280</td>
+      </tr>
+
+      <tr>
+        <td>निरक्षर व्यक्ती</td>
+        <td>250</td>
+        <td>110</td>
+        <td>140</td>
+      </tr>
+
+    </table>
+
+  </div>
+
+  
+	<style>
+		.socials ul {
+			list-style: none;
+			/* remove default bullets */
+			padding: 0;
+			margin: 0;
+		}
+
+		.socials ul li {
+			display: block;
+			/* stack items vertically */
+			margin: 10px 0;
+			/* spacing between items */
+		}
+
+		.socials ul li a {
+			display: flex;
+			/* align icon + text side by side */
+			align-items: center;
+			text-decoration: none;
+			/* remove underline */
+			color: #ffffffff;
+			/* text color */
+			font-size: 14px;
+			transition: color 0.3s ease;
+		}
+
+		.socials ul li a:hover {
+			color: #007bff;
+			/* hover effect */
+		}
+
+		.socials ul li img {
+			width: 34px;
+			height: 31px;
+			margin-right: 14px;
+			border-radius: 40px;
+		}
+	</style>
+    
+	<footer class="footer-main container-fluid no-padding">
+		<!-- Container -->
+		<div class="container">
+			<!-- Contact Detail -->
+
+			<div class="row">
+				<div class="col-md-3 col-sm-6 col-xs-12">
+					<aside class="widget widget-about">
+						<h3 class="widget-title">ग्रामपंचायत माळेगाव</h3>
+						<img src="https://gunjavane.mazigrampanchayat.com/assets/images/icon/section-border.png" alt="section-border">
+						<p>तालुका:भोर
+							जिल्हा: पुणे
+							महाराष्ट्र, <br> भारत
+							४१२२१३
+						</p>
+						<div class="time-schedule">
+							<p style="color: #c8bfbf;">गावाचा अभिमान, यशाचा संधान
+								— माळेगाव ग्रामपंचायत!</p>
+						</div>
+					</aside>
+				</div>
+
+				<div class="col-md-3 col-sm-6 col-xs-12">
+					<aside class="widget widget-newsletter">
+						<h3 class="widget-title">योजनांची माहिती पाहण्यासाठी</h3>
+						<img src="https://gunjavane.mazigrampanchayat.com/assets/images/icon/section-border.png" alt="section-border">
+						<p style="color: #c7c4c4;">नागरिकांनी खालील ॲप डाऊनलोड करणे</p>
+
+						<div class="socials">
+							<ul>
+								<li><a href="https://play.google.com/store/apps/details?id=com.avantecodeworx.zppune&amp;hl=mr" title="झेड.पी.पुणे संवाद"><img src="https://gunjavane.mazigrampanchayat.com/assets/images/icon/pune.webp" alt="">झेड.पी.पुणे संवाद</a></li>
+								<li><a href="https://play.google.com/store/apps/details?id=com.gsnirnay.app&amp;hl=mr" title="ग्रामपंचायत  निर्णय"><img src="https://gunjavane.mazigrampanchayat.com/assets/images/icon/p-nirnay.webp" alt="">ग्रामपंचायत निर्णय</a></li>
+								<li><a href="https://play.google.com/store/apps/details?id=com.meri_panchayat&amp;hl=hi" title="मेरी पंचायत"><img src="https://gunjavane.mazigrampanchayat.com/assets/images/icon/meri-p.webp" alt="">मेरी पंचायत</a></li>
+								<li><a href="https://play.google.com/store/apps/details?id=com.nic.gramsamvaad&amp;hl=hi" title="ग्राम संवाद"><img src="https://gunjavane.mazigrampanchayat.com/assets/images/icon/gramsanvad.webp" alt="">ग्राम संवाद</a></li>
+							</ul>
+						</div>
+					</aside>
+				</div>
+				<div class="col-md-3 col-sm-6 col-xs-12">
+					<aside class="widget widget-links">
+						<h3 class="widget-title">महत्त्वाच्या लिंक</h3>
+						<img src="https://gunjavane.mazigrampanchayat.com/assets/images/icon/section-border.png" alt="section-border">
+						<ul>
+							<li><a href="https://www.mygov.in/" title="माझे सरकार">माझे सरकार</a></li>
+							<li><a href="https://www.mygov.in/" title="भारत सरकार पोर्टल">भारत सरकार पोर्टल</a></li>
+							<li><a href="https://mahasec.maharashtra.gov.in/" title="महाराष्ट्र निवडणूक आयोग">निवडणूक आयोग</a></li>
+							<li><a href="https://rti.maharashtra.gov.in/index.action" title="माहितीचा अधिकार">माहितीचा अधिकार</a></li>
+							<li><a href="https://www.mahaonline.gov.in/Site/24/Maha-E-Seva-centers" title="महा ई सेवा केंद्र">महा ई सेवा केंद्र</a></li>
+							<li><a href="https://panchayat.gov.in/" title="पंचायती राज मंत्रालय">पंचायती राज मंत्रालय</a></li>
+						</ul>
+					</aside>
+				</div>
+				<div class="col-md-3 col-sm-6 col-xs-12">
+					<aside class="widget widget-newsletter">
+						<h3 class="widget-title">संपर्क</h3>
+						<img src="https://gunjavane.mazigrampanchayat.com/assets/images/icon/section-border.png" alt="section-border">
+						<p><i class="fa fa-envelope"></i> <a href="mailto:gunjvanegrampanchayat@gmail.com">malegaongrampanchayat@gmail.com </a></p>
+						<p><i class="fa fa-phone"></i><a href="tel:+919876543210">9021909135 </a> </p>
+
+						<div class="social">
+							<ul>
+								<li><a href="#" title="Facebook"><i class="fa fa-facebook"></i></a></li>
+								<li><a href="#" title="Twitter"><i class="fa fa-twitter"></i></a></li>
+								<li><a href="#" title="Google+"><i class="fa fa-google-plus"></i></a></li>
+								<li><a href="#" title="instagram"><i class="fa fa-instagram"></i></a></li>
+							</ul>
+						</div>
+					</aside>
+				</div>
+			</div>
+		</div><!-- Container /- -->
+		<!-- Bottom Footer -->
+		<div class="container-fluid no-padding bottom-footer">
+			<p>
+				© <span id="currentYear">2026</span>
+				| All Rights Reserved by Malegaon Grampanchayat| Designed &amp; Developed by
+				<a href="https://www.novamiinfotechs.com/" target="_blank" style="color:#ff9800; font-weight:600;">
+					Novami Infotech Pvt. Ltd.
+				</a>
+
+			</p>
+		</div>
+
+</body>
+</html>

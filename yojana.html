@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>योजना</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}
+
+/* Header */
+.header {
+  background: #1e4f8a;
+  color: white;
+  padding: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Container */
+.container {
+  padding: 10px;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+/* Title */
+.section-title {
+  font-size: 18px;
+  font-weight: bold;
+  border-left: 4px solid #2bb673;
+  padding-left: 10px;
+  margin-bottom: 10px;
+}
+
+/* List */
+.list-item {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.list-item:hover {
+  background: #f5f5f5;
+}
+
+.yojana-content {
+  display: none;
+  padding: 10px;
+  background: #fafafa;
+}
+
+.active {
+  color: #1e4f8a;
+  font-weight: bold;
+}
+* Content */
+.title {
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.image {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.text {
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li::before {
+  content: "✔ ";
+  color: green;
+}
+
+/* Footer styles */
+.socials ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.socials ul li {
+  display: block;
+  margin: 10px 0;
+}
+
+.socials ul li a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+}
+
+.socials ul li img {
+  width: 34px;
+  height: 31px;
+  margin-right: 14px;
+  border-radius: 40px;
+}
+
+.footer-main {
+  background: #322f2f;
+  color: white;
+  padding: 20px 0;
+}
+
+.bottom-footer {
+  background: #010d16;
+  text-align: center;
+  padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  ग्रामपंचायत माळेगाव
+</div>
+
+<div class="container">
+<div class="card">
+<div class="section-title">नागरिकांसाठी उपलब्ध योजना</div>
+
+<!-- 1 -->
+<div class="list-item" onclick="toggleYojana(1,this)">प्रधान मंत्री आवास योजना</div>
+<div class="yojana-content" id="yojana-1">
+<img src="PM-AWAS.jpg" class="image">
+<li>घरकुलासाठी आर्थिक मदत</li>
+<li>गरीब कुटुंबांना पक्के घर देण्याची योजना</li>
+<li>घर बांधण्यासाठी आर्थिक मदत दिली जाते</li>
+<li>महिलांच्या नावावर घराला प्राधान्य</li>
+<li>ग्रामीण व शहरी दोन्ही भागांसाठी लागू</li>
+</ul>
+</div>
+</div>
+
+<!-- 2 -->
+<div class="list-item" onclick="toggleYojana(2,this)">जल जीवन मिशन</div>
+<div class="yojana-content" id="yojana-2">
+<img src="JAL_JEEVAN_MISSION_JJM.png" class="image">
+<li>प्रत्येक घराला नळाद्वारे पाणी पुरवठा</li>
+<li>स्वच्छ व सुरक्षित पिण्याचे पाणी</li>
+<li>ग्रामीण भागातील पाणी समस्या दूर करणे</li>
+</div>
+
+<!-- 3 -->
+<div class="list-item" onclick="toggleYojana(3,this)">१५ वा वित्त आयोग निधी</div>
+<div class="yojana-content" id="yojana-3">
+<div class="text">गाव विकासासाठी निधी</div>
+</div>
+
+<!-- 4 -->
+<div class="list-item" onclick="toggleYojana(4,this)">MGNREGA</div>
+<div class="yojana-content" id="yojana-4">
+<img src="mahatma-gandhi-national-rural-employment-guarantee-scheme.webp" class="image">
+<ul>
+<li>ग्रामपंचायतींना विकासासाठी निधी</li>
+<li>रस्ते, पाणी, स्वच्छता यासाठी खर्च</li>
+<li>स्थानिक गरजेनुसार कामे केली जातात</li>
+</ul>
+</div>
+
+<!-- 5 -->
+<div class="list-item" onclick="toggleYojana(5,this)">तांडा/वस्ती सुधार योजना</div>
+<div class="yojana-content" id="yojana-5">
+<li>वस्ती व तांड्यांचा विकास</li>
+<li>रस्ते, पाणी, वीज सुविधा</li>
+<li>मूलभूत सुविधा उपलब्ध करून देणे</li>
+</div>
+
+<!-- 6 -->
+<div class="list-item" onclick="toggleYojana(6,this)">अनुसूचित जाती योजना</div>
+<div class="yojana-content" id="yojana-6">
+<img src="PRADHAN_MANTRI_ANUSUCHIT_JAATI_ABHUYDAY_YOJANA_(PM-_AJAY).png" class="image">
+<li>SC व नवबौध्दांसाठी विशेष योजना</li>
+<li>शिक्षण व रोजगारासाठी मदत</li>
+<li>आर्थिक सक्षमीकरण</li>
+</div>
+
+<!-- 7 -->
+<div class="list-item" onclick="toggleYojana(7,this)">रमाई आवास योजना</div>
+<div class="yojana-content" id="yojana-7">
+<img src="रमाई-आवास-घरकुल-योजना.png" class="image">
+<li>घरकुल बांधण्यासाठी आर्थिक मदत</li>
+<li>गरीब व वंचित घटकांसाठी योजना</li>
+<li>सुरक्षित निवासाची सुविधा</li>
+</div>
+
+<!-- 8 -->
+<div class="list-item" onclick="toggleYojana(8,this)">शबरी आवास योजना</div>
+<div class="yojana-content" id="yojana-8">
+<img src="shabarilogo.png" class="image">
+<li>आदिवासी कुटुंबांसाठी घरकुल योजना</li>
+<li>निवारा सुविधा उपलब्ध</li>
+<li>जीवनमान सुधारणा</li>
+</div>
+
+<!-- 9 -->
+<div class="list-item" onclick="toggleYojana(9,this)">जलयुक्त शिवार योजना</div>
+<div class="yojana-content" id="yojana-9">
+<img src="jalyukta shivar.avif" class="image">
+<li>पाणी साठवण व जलसंधारण</li>
+<li>शेतकऱ्यांसाठी पाणी उपलब्धता</li>
+<li>दुष्काळ निवारणासाठी उपाय</li>
+</div>
+
+<!-- 10 -->
+<div class="list-item" onclick="toggleYojana(10,this)">प्रधानमंत्री सूर्य घर योजना</div>
+<div class="yojana-content" id="yojana-10">
+<img src="pm-surya-ghar-yojana.webp" class="image">
+<li>घरावर सोलर पॅनल बसविणे</li>
+<li>वीज बचत व स्वच्छ ऊर्जा</li>
+<li>सरकारकडून अनुदान</li>
+</div>
+
+<!-- 11 -->
+<div class="list-item" onclick="toggleYojana(11,this)">लेक लाडकी योजना</div>
+<div class="yojana-content" id="yojana-11">
+<img src="lek-ladki-yojana.jpg" class="image">
+<li>मुलींसाठी आर्थिक सहाय्य</li>
+<li>शिक्षणासाठी प्रोत्साहन</li>
+<li>टप्प्याटप्प्याने पैसे दिले जातात</li>
+</div>
+
+<!-- 12 -->
+<div class="list-item" onclick="toggleYojana(12,this)">इंदिरा गांधी विधवा महिला योजना</div>
+<div class="yojana-content" id="yojana-12">
+<img src="indira gandhi.jpg" class="image">
+<li>विधवा महिलांसाठी आर्थिक मदत</li>
+<li>दरमहा पेन्शन सुविधा</li>
+<li>स्वावलंबनासाठी सहाय्य</li>
+</div>
+
+</div>
+</div>
+
+<style>
+/* Footer Styling */
+.footer {
+  background: #1c1c1c;
+  color: #fff;
+  padding: 40px 20px 10px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.footer h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  border-bottom: 2px wavy #f4a261;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.footer p,
+.footer li {
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li {
+  margin-bottom: 10px;
+}
+
+.footer ul li::before {
+  content: "▢ ";
+  color: #aaa;
+}
+
+.footer a {
+  color: #090909;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.footer-icons {
+  margin-top: 10px;
+}
+
+.footer-icons i {
+  border: 1px solid #aaa;
+  padding: 8px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #efebeb;
+  padding-top: 10px;
+  font-size: 13px;
+  color: #aaa;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+</style>
+
+<footer class="footer-main container-fluid no-padding">
+		<!-- Container -->
+		<div class="container">
+			<!-- Contact Detail -->
+
+			<div class="row">
+				<div class="col-md-3 col-sm-6 col-xs-12">
+					<aside class="widget widget-about">
+						<h3 class="widget-title">ग्रामपंचायत माळेगाव</h3>
+						<img src="https://gunjavane.mazigrampanchayat.com/assets/images/icon/section-border.png" alt="section-border">
+						<p>तालुका:भोर
+							जिल्हा: पुणे
+							महाराष्ट्र, <br> भारत
+							४१२२१३
+						</p>
+						<div class="time-schedule">
+							<p style="color: #c8bfbf;">गावाचा अभिमान, यशाचा संधान
+								— माळेगाव ग्रामपंचायत!</p>
+						</div>
+					</aside>
+				</div>
+
+				<div class="col-md-3 col-sm-6 col-xs-12">
+					<aside class="widget widget-newsletter">
+						<h3 class="widget-title">योजनांची माहिती पाहण्यासाठी</h3>
+						<img src="https://gunjavane.mazigrampanchayat.com/assets/images/icon/section-border.png" alt="section-border">
+						<p style="color: #c7c4c4;">नागरिकांनी खालील ॲप डाऊनलोड करणे</p>
+
+						<div class="socials">
+							<ul>
+								<li><a href="https://play.google.com/store/apps/details?id=com.avantecodeworx.zppune&amp;hl=mr" title="झेड.पी.पुणे संवाद"><img src="https://gunjavane.mazigrampanchayat.com/assets/images/icon/pune.webp" alt="">झेड.पी.पुणे संवाद</a></li>
+								<li><a href="https://play.google.com/store/apps/details?id=com.gsnirnay.app&amp;hl=mr" title="ग्रामपंचायत  निर्णय"><img src="https://gunjavane.mazigrampanchayat.com/assets/images/icon/p-nirnay.webp" alt="">ग्रामपंचायत निर्णय</a></li>
+								<li><a href="https://play.google.com/store/apps/details?id=com.meri_panchayat&amp;hl=hi" title="मेरी पंचायत"><img src="https://gunjavane.mazigrampanchayat.com/assets/images/icon/meri-p.webp" alt="">मेरी पंचायत</a></li>
+								<li><a href="https://play.google.com/store/apps/details?id=com.nic.gramsamvaad&amp;hl=hi" title="ग्राम संवाद"><img src="https://gunjavane.mazigrampanchayat.com/assets/images/icon/gramsanvad.webp" alt="">ग्राम संवाद</a></li>
+							</ul>
+						</div>
+					</aside>
+				</div>
+				<div class="col-md-3 col-sm-6 col-xs-12">
+					<aside class="widget widget-links">
+						<h3 class="widget-title">महत्त्वाच्या लिंक</h3>
+						<img src="https://gunjavane.mazigrampanchayat.com/assets/images/icon/section-border.png" alt="section-border">
+						<ul>
+							<li><a href="https://www.mygov.in/" title="माझे सरकार">माझे सरकार</a></li>
+							<li><a href="https://www.mygov.in/" title="भारत सरकार पोर्टल">भारत सरकार पोर्टल</a></li>
+							<li><a href="https://mahasec.maharashtra.gov.in/" title="महाराष्ट्र निवडणूक आयोग">निवडणूक आयोग</a></li>
+							<li><a href="https://rti.maharashtra.gov.in/index.action" title="माहितीचा अधिकार">माहितीचा अधिकार</a></li>
+							<li><a href="https://www.mahaonline.gov.in/Site/24/Maha-E-Seva-centers" title="महा ई सेवा केंद्र">महा ई सेवा केंद्र</a></li>
+							<li><a href="https://panchayat.gov.in/" title="पंचायती राज मंत्रालय">पंचायती राज मंत्रालय</a></li>
+						</ul>
+					</aside>
+				</div>
+				<div class="col-md-3 col-sm-6 col-xs-12">
+					<aside class="widget widget-newsletter">
+						<h3 class="widget-title">संपर्क</h3>
+						<img src="https://gunjavane.mazigrampanchayat.com/assets/images/icon/section-border.png" alt="section-border">
+						<p><i class="fa fa-envelope"></i> <a href="mailto:gunjvanegrampanchayat@gmail.com">malegaongrampanchayat@gmail.com </a></p>
+						<p><i class="fa fa-phone"></i><a href="tel:+919876543210">9021909135 </a> </p>
+
+						<div class="social">
+							<ul>
+								<li><a href="#" title="Facebook"><i class="fa fa-facebook"></i></a></li>
+								<li><a href="#" title="Twitter"><i class="fa fa-twitter"></i></a></li>
+								<li><a href="#" title="Google+"><i class="fa fa-google-plus"></i></a></li>
+								<li><a href="#" title="instagram"><i class="fa fa-instagram"></i></a></li>
+							</ul>
+						</div>
+					</aside>
+				</div>
+			</div>
+		</div><!-- Container /- -->
+		<!-- Bottom Footer -->
+		<div class="container-fluid no-padding bottom-footer">
+			<p>
+				© <span id="currentYear">2026</span>
+				| All Rights Reserved by Malegaon Grampanchayat| Designed &amp; Developed by
+				<a href="https://www.novamiinfotechs.com/" target="_blank" style="color:#ff9800; font-weight:600;">
+					Novami Infotech Pvt. Ltd.
+				</a>
+
+			</p>
+		</div>
+
+	
+	</footer>
+<script>
+function toggleYojana(id, el) {
+
+  let all = document.querySelectorAll('.yojana-content');
+  let items = document.querySelectorAll('.list-item');
+
+  all.forEach(x => x.style.display = "none");
+  items.forEach(i => i.classList.remove('active'));
+
+  let current = document.getElementById("yojana-" + id);
+  current.style.display = "block";
+  el.classList.add("active");
+}
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
